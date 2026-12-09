@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tietosuojaseloste – Sanakulta</title>
+<meta name="description" content="Sanakullan tietosuojaseloste.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --tausta: #EEF4FA; --pinta: #fff; --muste: #1B2A4A; --himmea: #5F6F89; --kulta: #D9B054; --kultaTumma: #B8892E; --laivasto: #1F3A6B; --viiva: #DCE5EF; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--tausta); color: var(--muste); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { background: var(--laivasto); color: #fff; }
+  header .sisus { display: flex; align-items: center; gap: 12px; padding: 14px 20px; }
+  header a { color: #fff; text-decoration: none; font-weight: 800; font-size: 20px; letter-spacing: .3px; }
+  header img { width: 36px; height: 36px; object-fit: contain; }
+  nav { margin-left: auto; display: flex; gap: 18px; }
+  nav a { font-weight: 600; font-size: 15px; opacity: .9; }
+  .sisus { max-width: 760px; margin: 0 auto; }
+  main .sisus { padding: 28px 20px 48px; }
+  .kortti { background: var(--pinta); border: 1px solid var(--viiva); border-radius: 22px; padding: 26px 24px; box-shadow: 0 6px 20px rgba(27,42,74,.06); }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 14px; }
+  h2 { font-size: 21px; margin: 30px 0 8px; }
+  h3 { font-size: 18px; margin: 22px 0 6px; }
+  p, li { color: #2B3A57; }
+  a { color: var(--kultaTumma); }
+  .taulu { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 10px 0; }
+  th, td { border: 1px solid var(--viiva); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--tausta); }
+  .sankari { text-align: center; padding: 20px 0 8px; }
+  .sankari img { width: 180px; height: auto; }
+  .sankari h1 { font-size: 38px; margin-top: 8px; }
+  .ala { color: var(--himmea); font-size: 19px; max-width: 560px; margin: 0 auto; }
+  .pelit { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin-top: 18px; }
+  .peli { background: var(--pinta); border: 1px solid var(--viiva); border-radius: 18px; padding: 14px 16px; }
+  .peli b { display: block; font-size: 16px; }
+  .peli span { color: var(--himmea); font-size: 14.5px; line-height: 1.45; }
+  .kaupat { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 22px 0 6px; }
+  .kauppa { background: var(--muste); color: #fff; border-radius: 14px; padding: 12px 20px; font-weight: 700; text-decoration: none; }
+  .pieni { color: var(--himmea); font-size: 14px; }
+  footer { color: var(--himmea); font-size: 14px; text-align: center; padding: 0 20px 36px; }
+  footer a { color: var(--himmea); margin: 0 8px; }
+  @media (max-width: 560px) { nav { display: none; } .sankari h1 { font-size: 31px; } }
+</style>
+</head>
+<body>
+<header><div class="sisus"><img src="kuulas.png" alt=""><a href="index.html">Sanakulta</a>
+<nav><a href="tuki.html">Tuki</a><a href="ehdot.html">Käyttöehdot</a><a href="tietosuoja.html">Tietosuoja</a></nav></div></header>
+<main><div class="sisus">
+<div class="kortti"><h1>Sanakulta: tietosuojaseloste (luonnos)</h1>
+<p>Päivitetty: [päivämäärä]</p>
+<h2>1. Rekisterinpitäjä</h2>
+<p>Hoxai Oy, Y-tunnus 3550592-2<br>Ahjokatu 14–16, 40320 Jyväskylä<br>Yhteydenotot tietosuoja-asioissa: <a href="mailto:sanakultaa@gmail.com">sanakultaa@gmail.com</a></p>
+<h2>2. Lyhyesti</h2>
+<ul><li>Sanakultaa voi pelata <strong>ilman tiliä</strong>. Silloin edistymisesi (valmennus, opitut sanat ja pelit) tallentuu vain puhelimeesi, eikä meille siirry mitään henkilötietoja.</li><li>Jos luot tilin, tallennamme <strong>sähköpostiosoitteesi</strong> ja <strong>edistymisesi</strong>, jotta ne säilyvät, vaikka vaihtaisit puhelinta.</li><li>Sanakulta <strong>ei näytä mainoksia</strong>, eikä se seuraa sinua muissa sovelluksissa tai verkkosivuilla. Emme myy tietojasi kenellekään.</li><li>Voit <strong>poistaa tilisi</strong> milloin tahansa sovelluksen Profiilissa. Silloin tilisi ja tilille tallennettu edistyminen poistetaan pysyvästi.</li></ul>
+<h2>3. Mitä tietoja käsittelemme ja miksi</h2>
+<div class="taulu"><table><thead><tr><th>Tieto</th><th>Mistä se tulee</th><th>Mihin sitä käytetään</th><th>Peruste</th></tr></thead><tbody><tr><td>Sähköpostiosoite</td><td>Annat sen, kun luot tilin</td><td>Kirjautuminen: lähetämme siihen kertakäyttöisen kirjautumiskoodin</td><td>Sopimus (palvelun tarjoaminen)</td></tr><tr><td>Edistyminen: valmennuksen eteneminen, opitut sanat, harjoitusten ja sanavarastotestien tulokset, pelien edistyminen sekä päiväputki (revontulet)</td><td>Syntyy, kun pelaat</td><td>Tallennus tilille, jotta edistyminen säilyy</td><td>Sopimus</td></tr><tr><td>Tekniset lokitiedot, kuten kirjautumisajat ja IP-osoite</td><td>Syntyvät palvelua käytettäessä</td><td>Tietoturva ja väärinkäytösten estäminen</td><td>Oikeutettu etu</td></tr><tr><td>Tilauksen tiedot (Sanakulta Plus)</td><td>App Store tai Google Play</td><td>Plussan avaaminen ja tilauksen voimassaolon tarkistus</td><td>Sopimus</td></tr></tbody></table></div>
+<p>Tilauksen maksu hoidetaan kokonaan Applen (App Store) tai Googlen (Google Play) kautta. <strong>Emme näe emmekä tallenna maksukorttisi tietoja.</strong></p>
+<p>Puhelimeen tallentuvat lisäksi asetukset (äänet ja värinä), Plussan tila ja sanavarastotestin yhteydessä kirjoittamasi omat kuvailut. Ne eivät siirry meille.</p>
+<h2>4. Kuka tietoja käsittelee puolestamme</h2>
+<p>Käytämme luotettavia palveluntarjoajia, jotka käsittelevät tietoja vain meidän ohjeidemme mukaan:</p>
+<ul><li><strong>Supabase</strong> (käyttäjätilit ja tietokanta). Palvelimet sijaitsevat EU:ssa.</li><li><strong>Brevo</strong> (kirjautumiskoodien lähettäminen sähköpostiin). Ranskalainen yritys, palvelimet EU:ssa.</li><li><strong>Apple ja Google</strong> (sovelluskaupat ja tilausten maksut). Niiden omat tietosuojaehdot koskevat ostoja.</li><li>[<strong>RevenueCat</strong> (tilausten tarkistus). Lisätään, kun maksut otetaan käyttöön. Yhdysvaltalainen yritys: siirto perustuu EU:n komission hyväksymiin vakiolausekkeisiin tai EU–USA-tietosuojakehykseen.]</li></ul>
+<h2>5. Kuinka kauan tietoja säilytetään</h2>
+<ul><li>Tilin tiedot ja edistyminen säilyvät, kunnes poistat tilin.</li><li>(C) ehdotus: jos tiliin ei ole kirjauduttu kolmeen vuoteen, tili poistetaan. Siitä ilmoitetaan sähköpostilla kuukautta ennen.</li><li>Tekniset lokitiedot poistuvat palveluntarjoajan käytännön mukaan, yleensä muutamassa viikossa.</li></ul>
+<h2>6. Sinun oikeutesi</h2>
+<p>Sinulla on oikeus:</p>
+<ul><li>saada tietää, mitä tietoja sinusta on tallennettu, ja saada niistä kopio</li><li>korjauttaa virheelliset tiedot</li><li>poistaa tietosi: tilin voi poistaa sovelluksen Profiilissa kohdasta <strong>Poista tili</strong></li><li>saada tietosi koneluettavassa muodossa (siirto-oikeus)</li><li>vastustaa tietojen käsittelyä, joka perustuu oikeutettuun etuun.</li></ul>
+<p>Pyynnöt voi lähettää osoitteeseen <a href="mailto:sanakultaa@gmail.com">sanakultaa@gmail.com</a>. Vastaamme kuukauden kuluessa.</p>
+<p>Jos katsot, että tietojasi käsitellään lainvastaisesti, voit tehdä valituksen <strong>tietosuojavaltuutetun toimistolle</strong> (<a href="https://tietosuoja.fi">tietosuoja.fi</a>).</p>
+<h2>7. Lapset</h2>
+<p>(C) ehdotus: tilin voi luoda 13 vuotta täyttänyt. Nuoremmat voivat pelata ilman tiliä, jolloin tietoja ei siirry meille. Ikärajan tarkistaa omistaja ennen julkaisua.</p>
+<h2>8. Ilmoitukset</h2>
+<p>Jos sallit ilmoitukset, Sanakulta voi muistuttaa päivän sanasta tai kokeilun päättymisestä. Ilmoitukset ajastetaan puhelimessa, eikä niitä varten lähetetä tietoja meille. Ilmoitukset voi ottaa pois käytöstä Profiilissa tai puhelimen asetuksista.</p>
+<h2>9. Muutokset</h2>
+<p>Jos tämä seloste muuttuu olennaisesti, kerromme siitä sovelluksessa.</p></div>
+</div></main>
+<footer><a href="tuki.html">Tuki ja yhteys</a> <a href="ehdot.html">Käyttöehdot</a> <a href="tietosuoja.html">Tietosuoja</a></footer>
+</body>
+</html>

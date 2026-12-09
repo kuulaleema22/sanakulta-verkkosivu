@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanakulta – sanavalmennus kauniiseen suomeen</title>
+<meta name="description" content="Sanakulta on sanavalmennus, jolla löydät uudelleen suomen kielen kauneimmat sanat ja otat ne omaan käyttöön.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --tausta: #EEF4FA; --pinta: #fff; --muste: #1B2A4A; --himmea: #5F6F89; --kulta: #D9B054; --kultaTumma: #B8892E; --laivasto: #1F3A6B; --viiva: #DCE5EF; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--tausta); color: var(--muste); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { background: var(--laivasto); color: #fff; }
+  header .sisus { display: flex; align-items: center; gap: 12px; padding: 14px 20px; }
+  header a { color: #fff; text-decoration: none; font-weight: 800; font-size: 20px; letter-spacing: .3px; }
+  header img { width: 36px; height: 36px; object-fit: contain; }
+  nav { margin-left: auto; display: flex; gap: 18px; }
+  nav a { font-weight: 600; font-size: 15px; opacity: .9; }
+  .sisus { max-width: 760px; margin: 0 auto; }
+  main .sisus { padding: 28px 20px 48px; }
+  .kortti { background: var(--pinta); border: 1px solid var(--viiva); border-radius: 22px; padding: 26px 24px; box-shadow: 0 6px 20px rgba(27,42,74,.06); }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 14px; }
+  h2 { font-size: 21px; margin: 30px 0 8px; }
+  h3 { font-size: 18px; margin: 22px 0 6px; }
+  p, li { color: #2B3A57; }
+  a { color: var(--kultaTumma); }
+  .taulu { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 10px 0; }
+  th, td { border: 1px solid var(--viiva); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--tausta); }
+  .sankari { text-align: center; padding: 20px 0 8px; }
+  .sankari img { width: 180px; height: auto; }
+  .sankari h1 { font-size: 38px; margin-top: 8px; }
+  .ala { color: var(--himmea); font-size: 19px; max-width: 560px; margin: 0 auto; }
+  .pelit { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin-top: 18px; }
+  .peli { background: var(--pinta); border: 1px solid var(--viiva); border-radius: 18px; padding: 14px 16px; }
+  .peli b { display: block; font-size: 16px; }
+  .peli span { color: var(--himmea); font-size: 14.5px; line-height: 1.45; }
+  .kaupat { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 22px 0 6px; }
+  .kauppa { background: var(--muste); color: #fff; border-radius: 14px; padding: 12px 20px; font-weight: 700; text-decoration: none; }
+  .pieni { color: var(--himmea); font-size: 14px; }
+  footer { color: var(--himmea); font-size: 14px; text-align: center; padding: 0 20px 36px; }
+  footer a { color: var(--himmea); margin: 0 8px; }
+  @media (max-width: 560px) { nav { display: none; } .sankari h1 { font-size: 31px; } }
+</style>
+</head>
+<body>
+<header><div class="sisus"><img src="kuulas.png" alt=""><a href="index.html">Sanakulta</a>
+<nav><a href="tuki.html">Tuki</a><a href="ehdot.html">Käyttöehdot</a><a href="tietosuoja.html">Tietosuoja</a></nav></div></header>
+<main><div class="sisus">
+
+<section class="sankari">
+  <img src="kuulas.png" alt="Kuulas, Sanakullan kultainen Suomen muotoinen hahmo">
+  <h1>Sanakulta</h1>
+  <p class="ala">Sanavalmennus kauniiseen suomeen. Löydä uudelleen sanat kuten <em>kuulas</em>, <em>autere</em> ja <em>rattoisa</em>, ja anna kielen kultautua.</p>
+  <div class="kaupat"><span class="kauppa">App Store – tulossa</span><span class="kauppa">Google Play – tulossa</span></div>
+</section>
+<h2>Kaunista kieltäsi -valmennus</h2>
+<p>Yli 850 kaunista sanaa 75 osassa. Tutut sanat menevät nopeasti, sillä sovellus kysyy ensin ja opettaa vain sen, mikä on sinulle uutta. Osat vaihtelevat: on löytöretkiä, peliosia ja syventäviä osia, joissa kirjoitat sanan ja käytät sitä omassa lauseessa. Päivän kertaus tuo opitut sanat takaisin juuri ennen kuin ne ehtivät unohtua, ja Sanavarastoni näyttää kaikki keräämäsi sanat. Muutama minuutti päivässä riittää.</p>
+<h2>Kymmenen leppoisaa peliä</h2>
+<div class="pelit"><div class="peli"><b>Viestin pelastus</b><span>Pelasta kaverin viesti englannista kauniiseen suomeen.</span></div><div class="peli"><b>Sanaparit</b><span>Yhdistä sana ja sen merkitys. Leppoisa ja rauhallinen.</span></div><div class="peli"><b>Jäälautat</b><span>Vauhtipeli: hyppää oikealle lautalle ennen kuin minuutti loppuu.</span></div><div class="peli"><b>Kultaa lauseeseen</b><span>Vaihda arkiset sanat kauniimmiksi.</span></div><div class="peli"><b>Sanajärvi</b><span>Valitse ja kirjoita, niin järvi täyttyy.</span></div><div class="peli"><b>Murretulkki</b><span>Tulkkaa murteet ja slangi yleiskielelle.</span></div><div class="peli"><b>Sävyportaat</b><span>Järjestä sanat heikoimmasta voimakkaimpaan.</span></div><div class="peli"><b>Kuulaksen retki</b><span>Valitse Kuulaksen matkapäiväkirjaan kauneimmat sanat.</span></div><div class="peli"><b>Sananlaskut</b><span>Täydennä vanha sananlasku ja opi sen viisaus.</span></div><div class="peli"><b>Sanapaja</b><span>Liitä alku ja loppu kauniiksi yhdyssanaksi.</span></div></div>
+<h2>Joka päivä uusi sana</h2>
+<p>Päivän sana sytyttää revontulet. Kun harjoittelet päivittäin, ne loistavat yhä kirkkaampina. Ei mainoksia, ei koskaan.</p>
+<h2>Ilmaiseksi tai Plussalla</h2>
+<p>Valmennuksen ensimmäinen osa on kokonaan ilmainen. Päivän sana, Kultaa lauseeseen -peli ja opittujen sanojen kertaus ovat aina ilmaisia. Sanakulta Plus avaa koko valmennuksen ja kaikki kymmenen peliä: 5,99 € kuukaudessa tai 39,99 € vuodessa. Uutena pelaajana voit kokeilla Plussaa 7 päivää ilmaiseksi.</p>
+
+</div></main>
+<footer><a href="tuki.html">Tuki ja yhteys</a> <a href="ehdot.html">Käyttöehdot</a> <a href="tietosuoja.html">Tietosuoja</a></footer>
+</body>
+</html>
